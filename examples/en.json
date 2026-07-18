@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "Acme Dashboard",
+    "welcome": "Welcome, {name}!",
+    "itemCount": "{count, plural, one {# item} other {# items}}",
+    "greetingOrdinal": "You finished {place, selectordinal, one {#st} two {#nd} few {#rd} other {#th}}!",
+    "logout": "Log out",
+    "progress": "{done} of {total} complete",
+    "priceNote": "Only {count, number, ::currency/USD} left"
+  },
+  "errors": {
+    "required": "This field is required",
+    "maxLength": "Must be at most {max} characters"
+  },
+  "footer": {
+    "copyright": "© 2026 Acme"
+  }
+}

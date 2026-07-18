@@ -1,0 +1,44 @@
+name: i18n-lint
+
+# Two things happen here:
+#   1. The linter's own test suite runs (this repo's real CI gate).
+#   2. A ready-to-copy "translation drift" gate is shown below — copy the
+#      `drift-gate` job into YOUR project's workflow and point it at your
+#      locales directory to fail the build when translations fall out of sync.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # Zero runtime dependencies — nothing to install.
+      - name: Run tests
+        run: node --test
+
+  # ---------------------------------------------------------------------------
+  # COPY THIS JOB into your own project. It has zero dependencies: just check
+  # out the linter (or vendor bin/ + src/) and run it against your locales.
+  # An error-severity finding exits non-zero, which fails the job and blocks
+  # the PR. See https://www.i18n-l10n.com/translation-workflows-cicd-pipeline-sync/github-actions-i18n-ci-gates/
+  # ---------------------------------------------------------------------------
+  drift-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # In this repo we lint the bundled fixtures, which ship DELIBERATE drift,
+      # so this step is expected to report findings. Point `--config` / the path
+      # at your real locales and it becomes a hard gate.
+      #   run: node bin/i18n-lint.js locales
+      - name: Check translation drift (demo — fixtures contain intentional drift)
+        continue-on-error: true
+        run: node bin/i18n-lint.js examples

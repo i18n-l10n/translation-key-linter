@@ -1,0 +1,13 @@
+{
+  "base": "en",
+  "locales": "examples",
+  "ignoreKeys": [],
+  "rules": {
+    "missing-key": "error",
+    "extra-key": "warn",
+    "empty-value": "warn",
+    "placeholder-mismatch": "error",
+    "icu-plural-category-mismatch": "error",
+    "icu-syntax-error": "error"
+  }
+}

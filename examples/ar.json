@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "لوحة تحكم Acme",
+    "welcome": "مرحبًا، {name}!",
+    "itemCount": "{count, plural, one {عنصر واحد} other {# عناصر}}",
+    "greetingOrdinal": "لقد أنهيت المركز {place}!",
+    "logout": "تسجيل الخروج",
+    "progress": "{done} من {total} مكتمل",
+    "priceNote": "بقي {count, number, ::currency/USD} فقط"
+  },
+  "errors": {
+    "required": "هذا الحقل مطلوب",
+    "maxLength": "يجب ألا يزيد عن {max} حرفًا"
+  },
+  "footer": {
+    "copyright": "© 2026 Acme"
+  }
+}

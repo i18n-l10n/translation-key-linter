@@ -1,0 +1,19 @@
+{
+  "app": {
+    "title": "Panel Acme",
+    "welcome": "Witaj, {name}!",
+    "itemCount": "{count, plural, one {# element} few {# elementy} many {# elementów} other {# elementu}}",
+    "greetingOrdinal": "Ukończyłeś {place}!",
+    "logout": "Wyloguj się",
+    "progress": "{done} z {total} ukończono",
+    "priceNote": "Pozostało tylko {count, number, ::currency/USD",
+    "extraPlural": "{n, plural, one {jeden} two {dwa} other {wiele}}"
+  },
+  "errors": {
+    "required": "To pole jest wymagane",
+    "maxLength": "Maksymalnie {max} znaków"
+  },
+  "footer": {
+    "copyright": "© 2026 Acme"
+  }
+}

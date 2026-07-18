@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "Tableau de bord Acme",
+    "welcome": "Bienvenue, {nom} !",
+    "itemCount": "{count, plural, one {# article} other {# articles}}",
+    "greetingOrdinal": "Vous avez terminé {place, selectordinal, one {#er} other {#e}} !",
+    "logout": "Se déconnecter",
+    "progress": "{done} sur {total} terminé",
+    "priceNote": "Plus que {count, number, ::currency/USD}",
+    "tagline": "La solution Acme"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire"
+  },
+  "footer": {
+    "copyright": "   "
+  }
+}
